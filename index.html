@@ -141,6 +141,16 @@ section{padding-block:72px}
 .card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(42,22,12,.14)}
 .card{position:relative}
 .card img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.fotos{position:relative}
+.fotos-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.fotos-track::-webkit-scrollbar{display:none}
+.fotos-track img{flex:0 0 100%;scroll-snap-align:start}
+.fotos-badge{position:absolute;top:10px;right:10px;background:rgba(42,22,12,.65);color:#FFFFFF;font-size:.8rem;padding:4px 10px;border-radius:999px;pointer-events:none}
+.fotos-dots{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.fotos-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.6);box-shadow:0 0 3px rgba(0,0,0,.4)}
+.fotos-dots i.on{background:#FFFFFF;width:20px;border-radius:4px}
+.fotos-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.85);color:#2A160C;font-size:1.5rem;line-height:1;cursor:pointer;display:grid;place-items:center}
+.fotos-btn.prev{left:8px}.fotos-btn.next{right:8px}
 .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
 .card h3{font-family:var(--font-head);font-size:1.25rem;font-weight:700}
 .card p{margin:0;color:var(--muted);font-size:1rem}
@@ -268,27 +278,33 @@ footer small{color:var(--muted)}
         <p>Algunos de los productos que tenemos todos los días. Preguntanos por tortas y pedidos especiales.</p>
       </div>
       <div class="grid">
-        <article class="card"><img src="img/alfajores-glaseados.jpg" alt="Alfajores bañados en chocolate negro y blanco" loading="lazy">
+        <article class="card"><div class="fotos" data-n="2"><div class="fotos-track"><img src="img/alfajores-2.jpg" alt="Alfajores bañados en chocolate negro y blanco con toppings" loading="lazy"><img src="img/alfajores-glaseados.jpg" alt="Alfajores bañados en chocolate negro y blanco" loading="lazy"></div><span class="fotos-badge">1/2 · deslizá ›</span><div class="fotos-dots"><i class="on"></i><i></i></div><button class="fotos-btn prev" aria-label="Foto anterior">‹</button><button class="fotos-btn next" aria-label="Foto siguiente">›</button></div>
           <div class="body"><h3>Alfajores glaseados</h3><p>Bañados en chocolate, con dulce de leche.</p><p class="frase">¡Endulzá tu día con uno de estos!</p></div></article>
         <article class="card"><img src="img/alfajores-coco.jpg" alt="Alfajores de maicena con coco rallado" loading="lazy">
           <div class="body"><h3>Alfajores de maicena</h3><p>Con coco rallado. Grandes o chicos.</p><p class="frase">Clásicos de siempre, como los de la abuela.</p></div></article>
-        <article class="card"><img src="img/tarta-manzana.jpg" alt="Tarta de manzana con cereza" loading="lazy">
+        <article class="card"><div class="fotos" data-n="3"><div class="fotos-track"><img src="img/tarta-manzana-2.jpg" alt="Tartitas de manzana con cereza y coco" loading="lazy"><img src="img/tartitas-coco.jpg" alt="Tartitas de coco con cereza" loading="lazy"><img src="img/tarta-manzana.jpg" alt="Tarta de manzana con cereza" loading="lazy"></div><span class="fotos-badge">1/3 · deslizá ›</span><div class="fotos-dots"><i class="on"></i><i></i><i></i></div><button class="fotos-btn prev" aria-label="Foto anterior">‹</button><button class="fotos-btn next" aria-label="Foto siguiente">›</button></div>
           <div class="body"><h3>Tartas</h3><p>Manzana, coco, cereza y pasta frola.</p><p class="frase">Ideal para compartir en familia.</p></div></article>
         <article class="card"><img src="img/lemon-pie.jpg" alt="Mini lemon pies con merengue" loading="lazy">
           <div class="body"><h3>Mini lemon pie</h3><p>Con merengue italiano gratinado.</p><p class="frase">Un bocado cítrico que enamora.</p></div></article>
+        <article class="card"><img src="img/tartitas-merengue.jpg" alt="Tartitas con merengue, chocolate y cereza" loading="lazy">
+          <div class="body"><h3>Tartitas de merengue y chocolate</h3><p>Con merengue, baño de chocolate y cereza.</p><p class="frase">El toque dulce para la semana.</p></div></article>
         <article class="card"><img src="img/tarta-chocolate.jpg" alt="Tarta de chocolate con granas de colores" loading="lazy" style="object-position:50% 100%">
           <div class="body"><h3>Tarta de chocolate</h3><p>Con ganache y granas de colores.</p><p class="frase">Para los fanáticos del chocolate.</p></div></article>
         <article class="card"><img src="img/scones.jpg" alt="Scones dorados" loading="lazy">
           <div class="body"><h3>Scones</h3><p>Esponjosos, ideales para la merienda.</p><p class="frase">El compañero perfecto del mate.</p></div></article>
         <article class="card"><img src="img/facturas-hojaldre.jpg" alt="Facturas de hojaldre con glaseado y chocolate" loading="lazy">
           <div class="body"><h3>Facturas de hojaldre</h3><p>Cañones, palmeras, arrolladitos y conitos.</p><p class="frase">Crocantes y recién horneadas.</p></div></article>
-        <article class="card"><img src="img/medialunas.jpg" alt="Medialunas con azúcar impalpable" loading="lazy">
+        <article class="card"><div class="fotos" data-n="3"><div class="fotos-track"><img src="img/medialunas-2.jpg" alt="Medialunas doradas recién horneadas" loading="lazy"><img src="img/medialunas-3.jpg" alt="Medialunas de manteca con almíbar" loading="lazy"><img src="img/medialunas.jpg" alt="Medialunas con azúcar impalpable" loading="lazy"></div><span class="fotos-badge">1/3 · deslizá ›</span><div class="fotos-dots"><i class="on"></i><i></i><i></i></div><button class="fotos-btn prev" aria-label="Foto anterior">‹</button><button class="fotos-btn next" aria-label="Foto siguiente">›</button></div>
           <div class="body"><h3>Medialunas</h3><p>Doraditas, de manteca.</p><p class="frase">El desayuno argentino por excelencia.</p></div></article>
         <article class="card"><img src="img/donas.jpg" alt="Rosquitas fritas con azúcar" loading="lazy">
           <div class="body"><h3>Rosquitas azucaradas</h3><p>Fritas y pasadas por azúcar.</p><p class="frase">Un antojo dulce para la merienda.</p></div></article>
+        <article class="card"><img src="img/bolas-fraile.jpg" alt="Bolas de fraile rellenas con dulce de leche" loading="lazy">
+          <div class="body"><h3>Bolas de fraile</h3><p>Fritas, con azúcar y rellenas de dulce de leche.</p><p class="frase">Esponjosas y bien rellenas.</p></div></article>
+        <article class="card"><img src="img/tortas-fritas.jpg" alt="Canasta de tortas fritas doradas" loading="lazy">
+          <div class="body"><h3>Tortas fritas</h3><p>Doraditas y caseras, como en casa.</p><p class="frase">Las ves y las querés.</p></div></article>
         <article class="card"><img src="img/chipa.jpg" alt="Canasta de chipa recién horneado" loading="lazy">
           <div class="body"><h3>Chipa</h3><p>Calentito y bien quesoso.</p><p class="frase">Calentito, ¡no dura nada!</p></div></article>
-        <article class="card"><img src="img/bolsa-surtida.jpg" alt="Bolsa de masas y galletitas surtidas" loading="lazy">
+        <article class="card"><div class="fotos" data-n="2"><div class="fotos-track"><img src="img/pepas.jpg" alt="Bandejas de pepas de membrillo y masitas" loading="lazy"><img src="img/bolsa-surtida.jpg" alt="Bolsa de masas y galletitas surtidas" loading="lazy"></div><span class="fotos-badge">1/2 · deslizá ›</span><div class="fotos-dots"><i class="on"></i><i></i></div><button class="fotos-btn prev" aria-label="Foto anterior">‹</button><button class="fotos-btn next" aria-label="Foto siguiente">›</button></div>
           <div class="body"><h3>Masas surtidas</h3><p>Galletitas, pepas y masitas en bolsa.</p><p class="frase">Un poquito de todo para darte el gusto.</p></div></article>
         <article class="card"><img src="img/pan-frances.jpg" alt="Panes franceses recién horneados" loading="lazy">
           <div class="body"><h3>Pan francés</h3><p>Crocante por fuera, tierno por dentro.</p><p class="frase">Recién salido del horno, todas las mañanas.</p></div></article>
@@ -306,6 +322,10 @@ footer small{color:var(--muted)}
           <div class="body"><h3>Bizcochitos de grasa</h3><p>Los de siempre, livianos y dorados.</p><p class="frase">El mate sin bizcochitos no es lo mismo.</p></div></article>
         <article class="card"><img src="img/palitos.jpg" alt="Canasta de grisines italianos con hierbas" loading="lazy">
           <div class="body"><h3>Grisines italianos</h3><p>En todas sus variedades: con hierbas, especias y más.</p><p class="frase">El acompañante ideal de tu picada.</p></div></article>
+        <article class="card"><img src="img/pre-pizza-2.jpg" alt="Masas precocidas para pizza en su bolsa" loading="lazy">
+          <div class="body"><h3>Prepizzas</h3><p>Masa precocida con salsa, lista para tu horno.</p><p class="frase">Pizza con sabor casero en minutos.</p></div></article>
+        <article class="card"><img src="img/sandwiches-miga.jpg" alt="Sándwiches de miga de jamón y queso" loading="lazy">
+          <div class="body"><h3>Sándwiches de miga</h3><p>De jamón y queso, bien rellenos.</p><p class="frase">Listos para disfrutar.</p></div></article>
       </div>
     </div>
   </section>
@@ -388,6 +408,11 @@ b.addEventListener('click',function(){set(p.hidden)});c.addEventListener('click'
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
 (function(){var v=document.getElementById('lela-video'),s=document.getElementById('video-sound'),w=document.getElementById('snd-wave');if(!v||!s)return;
 s.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.play().catch(function(){})}s.setAttribute('aria-pressed',!v.muted);s.setAttribute('aria-label',v.muted?'Activar sonido':'Silenciar');w.setAttribute('d',v.muted?'m23 9-6 6M17 9l6 6':'M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14')});})();
+(function(){document.querySelectorAll('.fotos').forEach(function(g){var t=g.querySelector('.fotos-track'),n=+g.dataset.n,b=g.querySelector('.fotos-badge'),d=g.querySelectorAll('.fotos-dots i');
+function cur(){return Math.round(t.scrollLeft/t.clientWidth)}
+t.addEventListener('scroll',function(){var i=Math.min(n-1,Math.max(0,cur()));b.textContent=(i+1)+'/'+n+(i<n-1?' · deslizá ›':'');d.forEach(function(x,k){x.className=k===i?'on':''})},{passive:true});
+function go(k){t.scrollTo({left:((cur()+k+n)%n)*t.clientWidth,behavior:'smooth'})}
+g.querySelector('.prev').addEventListener('click',function(){go(-1)});g.querySelector('.next').addEventListener('click',function(){go(1)});});})();
 </script>
 <footer>
   <div class="wrap">
