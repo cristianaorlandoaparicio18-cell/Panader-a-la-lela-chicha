@@ -150,7 +150,7 @@ section{padding-block:72px}
 .bv.on .bv-caja{transform:none}
 .bv-foto{position:relative;height:210px;overflow:hidden;border-bottom:6px solid #B3262E}
 .bv-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.bv-sello{position:absolute;left:12px;bottom:12px;background:#B3262E;color:#FFFFFF;font-weight:800;font-size:.9rem;padding:6px 12px;border-radius:999px;transform:rotate(-4deg);box-shadow:0 4px 10px rgba(0,0,0,.25);animation:bv-late 1.6s ease-in-out infinite}
+.bv-sello{position:absolute;left:12px;bottom:12px;background:#B3262E;color:#FFFFFF;font-weight:800;font-size:.9rem;padding:7px 14px;border-radius:14px;max-width:calc(100% - 24px);text-align:left;line-height:1.25;transform:rotate(-3deg);box-shadow:0 4px 10px rgba(0,0,0,.25);animation:bv-late 1.6s ease-in-out infinite}
 .bv-txt{padding:20px 22px 24px}
 .bv-txt small{display:block;color:#2F7A45;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem}
 .bv-txt h2{font-family:var(--font-head);font-size:1.75rem;line-height:1.15;margin:8px 0 10px;color:#2A160C}
@@ -161,7 +161,8 @@ section{padding-block:72px}
 .bv-nieve{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 .bv-nieve i{position:absolute;top:-20px;color:#FFFFFF;font-style:normal;opacity:.9;animation:bv-cae linear infinite}
 @keyframes bv-cae{to{transform:translateY(110vh) rotate(360deg)}}
-@keyframes bv-late{50%{transform:rotate(-4deg) scale(1.08)}}
+@keyframes bv-late{50%{transform:rotate(-3deg) scale(1.05)}}
+.bv-sello small{display:block;font-weight:600;font-size:.8rem;opacity:.95}
 @media (prefers-reduced-motion:reduce){.bv-caja,.bv{transition:none}.bv-nieve{display:none}.bv-sello{animation:none}}
 
 /* Adornos navideños (prueba) */
@@ -497,7 +498,7 @@ for(var i=0;i<m;i++){var e=document.createElement('i');var k=i%5;e.textContent=f
   <div class="bv-nieve" aria-hidden="true"></div>
   <div class="bv-caja">
     <button type="button" class="bv-cerrar" aria-label="Cerrar">×</button>
-    <div class="bv-foto"><img src="img/pan-dulce.jpg" alt="Pan dulce de La Lela Chicha"><span class="bv-sello">¡Ya llegaron!</span></div>
+    <div class="bv-foto"><img src="img/pan-dulce.jpg" alt="Pan dulce de La Lela Chicha"><span class="bv-sello">Panes elaborados en Lela Chicha<small>De nuestra propia producción</small></span></div>
     <div class="bv-txt">
       <small>Mes de las fiestas</small>
       <h2 id="bv-titulo">Los mejores <span>panes dulces</span> de Caleta Olivia</h2>
