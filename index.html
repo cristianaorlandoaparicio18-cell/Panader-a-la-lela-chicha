@@ -133,6 +133,15 @@ section{padding-block:72px}
 .artesanal{margin:28px 0 0;text-align:center;font-size:1.1rem;color:var(--chocolate)}
 .artesanal strong{color:var(--naranja)}
 
+/* Fiestas */
+.fiestas{background:linear-gradient(170deg,#FFFDF8 0%,#FBEFE6 100%);position:relative}
+.fiestas .eyebrow{color:#B3262E}
+.fiestas .sec-head h2 .rojo{color:#B3262E}
+.fiestas .sec-head h2 .verde{color:#2F7A45}
+.fiestas-cinta{display:inline-block;margin-top:10px;background:#B3262E;color:#FFFFFF;font-weight:700;padding:6px 16px;border-radius:999px;font-size:1rem}
+.fiestas .card{border-top:5px solid #B3262E}
+.fiestas .card:nth-child(2n){border-top-color:#2F7A45}
+
 /* Productos */
 .card .frase{margin-top:auto!important;padding-top:12px;font-family:var(--font-head);font-style:italic;font-weight:500;font-size:1.05rem!important;color:var(--naranja)!important}
 
@@ -248,6 +257,7 @@ footer small{color:var(--muted)}
     <a href="#inicio" class="brand">La Lela Chicha</a>
     <nav aria-label="Principal">
       <ul>
+        <li><a href="#fiestas">Fiestas</a></li>
         <li><a href="#productos">Productos</a></li>
         <li><a href="#especiales">Especiales</a></li>
         <li><a href="#local">El local</a></li>
@@ -266,6 +276,25 @@ footer small{color:var(--muted)}
           <video id="lela-video" src="img/video.mp4" poster="img/video-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Video del local: canasta de bizcochos frente al logo de La Lela Chicha"></video>
           <button type="button" class="video-sound" id="video-sound" aria-label="Activar sonido" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path id="snd-wave" d="m23 9-6 6M17 9l6 6"/></svg></button>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fiestas" class="fiestas">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Especial Navidad y Año Nuevo</span>
+        <h2>¡Por las fiestas, <span class="rojo">a pleno</span> en <span class="verde">Lela Chicha</span>!</h2>
+        <p>Lo más rico para tu mesa navideña, hecho a mano en nuestro local.</p>
+        <span class="fiestas-cinta">Hacé tu pedido con tiempo</span>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="fotos" data-n="2"><div class="fotos-track"><img src="img/pan-dulce.jpg" alt="Pan dulce de La Lela Chicha en su bolsa con moño" loading="lazy"><img src="img/pan-dulce-2.jpg" alt="Porción de pan dulce con frutas y nueces" loading="lazy"></div><span class="fotos-badge">1/2 · deslizá ›</span><div class="fotos-dots"><i class="on"></i><i></i></div><button class="fotos-btn prev" aria-label="Foto anterior">‹</button><button class="fotos-btn next" aria-label="Foto siguiente">›</button></div>
+          <div class="body"><h3>Pan dulce</h3><p>Esponjoso, con frutas y nueces, en bolsa con moño.</p><p class="frase">El infaltable de la mesa navideña.</p></div></article>
+        <article class="card"><img src="img/galletitas-corazon.jpg" alt="Galletitas corazón con membrillo bañadas en chocolate" loading="lazy">
+          <div class="body"><h3>Galletitas corazón</h3><p>Con dulce de membrillo y bañadas en chocolate negro y blanco.</p><p class="frase">Un regalo dulce para las fiestas.</p></div></article>
+        <article class="card"><img src="img/arrollados-jyq.jpg" alt="Canasta de arrolladitos de hojaldre con jamón y queso" loading="lazy">
+          <div class="body"><h3>Arrolladitos de jamón y queso</h3><p>De hojaldre, bien rellenos.</p><p class="frase">Para la picada de Nochebuena.</p></div></article>
       </div>
     </div>
   </section>
@@ -316,7 +345,7 @@ footer small{color:var(--muted)}
           <div class="body"><h3>Pan lactal</h3><p>Suave y esponjoso, ideal para tostadas y sándwiches.</p><p class="frase">Tus tostadas nunca fueron tan ricas.</p></div></article>
         <article class="card"><img src="img/pan-integral.jpg" alt="Panes integrales con semillas" loading="lazy">
           <div class="body"><h3>Pan integral con semillas</h3><p>Con girasol, sésamo y lino.</p><p class="frase">Rico y nutritivo, para cuidarte con sabor.</p></div></article>
-        <article class="card"><img src="img/grasantitos.jpg" alt="Canasta de saborizados de hojaldre" loading="lazy">
+        <article class="card"><div class="fotos" data-n="2"><div class="fotos-track"><img src="img/grasantitos-2.jpg" alt="Canasta de saborizados de hojaldre con panceta" loading="lazy"><img src="img/grasantitos.jpg" alt="Canasta de saborizados de hojaldre" loading="lazy"></div><span class="fotos-badge">1/2 · deslizá ›</span><div class="fotos-dots"><i class="on"></i><i></i></div><button class="fotos-btn prev" aria-label="Foto anterior">‹</button><button class="fotos-btn next" aria-label="Foto siguiente">›</button></div>
           <div class="body"><h3>Saborizados</h3><p>Hojaldrados y crocantes, con trocitos bien sabrosos.</p><p class="frase">Imposible comer uno solo.</p></div></article>
         <article class="card"><img src="img/bizcochos-grasa.jpg" alt="Canasta de bizcochitos de grasa" loading="lazy">
           <div class="body"><h3>Bizcochitos de grasa</h3><p>Los de siempre, livianos y dorados.</p><p class="frase">El mate sin bizcochitos no es lo mismo.</p></div></article>
