@@ -287,6 +287,16 @@ footer .wrap{justify-content:center!important}
 footer{background:#FFFFFF;color:var(--chocolate);border-top:4px solid var(--amarillo)}
 footer .wrap{padding-bottom:110px!important;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-block:28px}
 footer small{color:var(--muted)}
+/* ---------- Aviso de encargos (arriba de todo) ---------- */
+.encargos{background:var(--amarillo-suave);border-bottom:3px solid var(--amarillo);padding:26px 0 24px;text-align:center}
+.encargos .enc-tit{margin:0 0 6px;font-family:var(--font-head);font-weight:700;font-size:clamp(1.55rem,5vw,2.2rem);line-height:1.15;color:var(--chocolate)}
+.encargos .enc-tit span{color:var(--naranja)}
+.encargos .enc-sub{margin:0 0 14px;font-weight:700;color:var(--muted)}
+.enc-lista{list-style:none;margin:0 auto 16px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:760px}
+.enc-lista li{background:#FFFFFF;border:2px solid var(--amarillo);border-radius:999px;padding:8px 16px;font-weight:800;font-size:1.05rem;color:var(--chocolate)}
+.enc-lista li small{display:block;font-weight:600;font-size:.88rem;color:var(--muted)}
+.enc-btn{display:inline-block;background:var(--naranja);color:#FFFFFF;border:0;border-radius:999px;padding:13px 26px;font:800 1.08rem var(--font-body);cursor:pointer;box-shadow:0 6px 16px rgba(238,122,53,.35)}
+.enc-btn:hover{filter:brightness(1.05)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Panadería La Lela Chicha","telephone":"+5492974055963","sameAs":["https://www.tiktok.com/@panaderialalelachicha"],"address":{"@type":"PostalAddress","streetAddress":"Avenida Emilia Arce 2054, Barrio Rotary 23","addressLocality":"Caleta Olivia","addressRegion":"Santa Cruz","postalCode":"Z9011","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:30","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"15:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"21:00"}]}</script>
 </head>
@@ -309,6 +319,19 @@ footer small{color:var(--muted)}
 </header>
 
 <main id="inicio">
+  <section class="encargos" aria-labelledby="enc-tit">
+    <div class="wrap">
+      <p class="enc-tit" id="enc-tit">📋 ¡Estamos <span>agendando pedidos</span>!</p>
+      <p class="enc-sub">Encargá con tiempo y te lo tenemos listo:</p>
+      <ul class="enc-lista">
+        <li>Pan de chips</li>
+        <li>Pan de miga</li>
+        <li>Pan de pancho</li>
+        <li>Sanguchitos de miga<small>Jamón y queso, primavera y más de la casa</small></li>
+      </ul>
+      <button type="button" class="enc-btn" id="enc-btn">Hacé tu encargo</button>
+    </div>
+  </section>
   <section class="hero" style="padding-block:0">
     <div class="wrap">
       <h1 class="sr-only">Panadería La Lela Chicha</h1>
@@ -530,5 +553,6 @@ bv.addEventListener('click',function(ev){if(ev.target===bv||ev.target===n)cerrar
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!bv.hidden)cerrar(false)});
 })();
 </script>
+<script>document.getElementById('enc-btn').addEventListener('click',function(){var p=document.getElementById('wa-panel');if(p.hidden)document.getElementById('wa-btn').click();});</script>
 </body>
 </html>
